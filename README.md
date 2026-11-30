@@ -64,7 +64,7 @@ Once running, point your application to `http://localhost:8080/v1/chat/completio
 
 ### 🔗 Ready to unify your AI stack?
 
-[![Deploy Now](https://img.shields.io/badge/🚀_DEPLOY_NOW-4A00E0?style=for-the-badge&logoColor=white)](https://share.google/heI5PPy0IdR4HyCmY)
+[![Deploy Now](https://img.shields.io/badge/🚀_DEPLOY_NOW-4A00E0?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
 
 </div>
 
@@ -84,7 +84,7 @@ Additionally, the proxy supports advanced features like **prompt caching** and *
 
 ### ⚙️ Need a detailed setup walkthrough?
 
-[![View Guide](https://img.shields.io/badge/🛠️_VIEW_SETUP_GUIDE-8E2DE2?style=for-the-badge&logoColor=white)](https://share.google/heI5PPy0IdR4HyCmY)
+[![View Guide](https://img.shields.io/badge/🛠️_VIEW_SETUP_GUIDE-8E2DE2?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
 
 </div>
 
@@ -108,7 +108,7 @@ The system also includes a lightweight web dashboard (accessible at `/dashboard`
 
 ### 🚀 Start routing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-E10098?style=for-the-badge&logoColor=white)](https://share.google/heI5PPy0IdR4HyCmY)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-E10098?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
 
 </div>
 
